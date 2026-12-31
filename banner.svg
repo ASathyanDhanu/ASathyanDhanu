@@ -38,10 +38,8 @@
     </style>
   </defs>
 
-  <!-- Dark Background -->
   <rect width="850" height="220" rx="8" fill="#030705" />
 
-  <!-- Falling Matrix Code Columns -->
   <g class="matrix-col">
     <text x="25" y="0">0 1 A { 9 # E 2 7 X 1 0
       <animateTransform attributeName="transform" type="translate" from="0 -40" to="0 240" dur="4s" repeatCount="indefinite" />
@@ -69,15 +67,8 @@
     </text>
   </g>
 
-  <!-- Center Glowing Terminal Box -->
   <rect x="175" y="45" width="500" height="130" rx="6" class="terminal-box" filter="url(#glow)" />
-
-  <!-- Terminal Header -->
   <text x="192" y="68" class="auth-text">&gt; AUTHENTICATING...</text>
-
-  <!-- Main Name -->
   <text x="425" y="118" text-anchor="middle" class="name-text" filter="url(#glow)">SATHYAN</text>
-
-  <!-- Subtitle / Role -->
   <text x="425" y="150" text-anchor="middle" class="role-text">Cloud Learner // AWS &amp; Cloud Infrastructure</text>
 </svg>
