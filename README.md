@@ -14,7 +14,7 @@
 
   <!-- Row 1 Badges -->
   <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="[LinkedIn](https://www.linkedin.com/in/sathyan-a-032487193/)" />
+    <img src="https://shields.io" alt="https://www.linkedin.com/in/sathyan-a-032487193/" />
   </a>
   <a href="https://github.com">
     <img src="https://shields.io" alt="Repos" />
@@ -72,5 +72,5 @@
 
 <div align="center">
   <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-  <img src="https://herokuapp.com" height="165" alt="GitHub Streak" />
+  <img src="https://demolab.com" height="165" alt="GitHub Streak" />
 </div>
