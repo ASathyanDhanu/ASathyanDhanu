@@ -157,9 +157,9 @@ Learning Linux through daily practical exercises.
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <a href="https://github.com">
-    <img src="https://cdnsoft.net" alt="GitHub Trophies" />
-  </a>
+
+<img src="https://github-profile-trophy.vercel.app/?username=ASathyanDhanu&theme=algolia&no-frame=true&no-bg=true&margin-w=5" width="100%" />
+
 </div>
 
 ---
