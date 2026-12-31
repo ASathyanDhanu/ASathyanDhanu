@@ -1,0 +1,83 @@
+<svg width="850" height="220" viewBox="0 0 850 220" xmlns="http://w3.org">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <style>
+      .matrix-col {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 13px;
+        fill: #00ff41;
+        opacity: 0.45;
+      }
+      .terminal-box {
+        fill: #050a07;
+        stroke: #00ff41;
+        stroke-width: 2;
+      }
+      .auth-text {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 12px;
+        fill: #00ff41;
+        letter-spacing: 1px;
+      }
+      .name-text {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 40px;
+        font-weight: bold;
+        fill: #00ff41;
+        letter-spacing: 6px;
+      }
+      .role-text {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 14px;
+        fill: #4ade80;
+        letter-spacing: 1.5px;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Background -->
+  <rect width="850" height="220" rx="8" fill="#030705" />
+
+  <!-- Falling Matrix Code Columns -->
+  <g class="matrix-col">
+    <text x="25" y="0">0 1 A { 9 # E 2 7 X 1 0
+      <animateTransform attributeName="transform" type="translate" from="0 -40" to="0 240" dur="4s" repeatCount="indefinite" />
+    </text>
+    <text x="65" y="0">F 5 D 9 / 3 [ { 3 % A 8
+      <animateTransform attributeName="transform" type="translate" from="0 -80" to="0 240" dur="5.2s" repeatCount="indefinite" />
+    </text>
+    <text x="115" y="0">8 * = 8 C 1 9 5 F 0 B E
+      <animateTransform attributeName="transform" type="translate" from="0 -20" to="0 240" dur="3.6s" repeatCount="indefinite" />
+    </text>
+    <text x="165" y="0">A 1 + 0 3 @ # / 9 1 &amp; {
+      <animateTransform attributeName="transform" type="translate" from="0 -60" to="0 240" dur="4.8s" repeatCount="indefinite" />
+    </text>
+    <text x="670" y="0">0 8 D F @ } 0 3 1 = 0 ]
+      <animateTransform attributeName="transform" type="translate" from="0 -50" to="0 240" dur="4.3s" repeatCount="indefinite" />
+    </text>
+    <text x="720" y="0">4 1 ] 1 D F A 1 C 0 ] [
+      <animateTransform attributeName="transform" type="translate" from="0 -90" to="0 240" dur="5.5s" repeatCount="indefinite" />
+    </text>
+    <text x="770" y="0">4 [ B &amp; | % 6 [ 4 % 8 &lt;
+      <animateTransform attributeName="transform" type="translate" from="0 -30" to="0 240" dur="3.9s" repeatCount="indefinite" />
+    </text>
+    <text x="815" y="0">3 2 1 0 9 A &amp; % @ F 1 =
+      <animateTransform attributeName="transform" type="translate" from="0 -70" to="0 240" dur="4.6s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Center Glowing Terminal Box -->
+  <rect x="175" y="45" width="500" height="130" rx="6" class="terminal-box" filter="url(#glow)" />
+
+  <!-- Terminal Header -->
+  <text x="192" y="68" class="auth-text">&gt; AUTHENTICATING...</text>
+
+  <!-- Main Name -->
+  <text x="425" y="118" text-anchor="middle" class="name-text" filter="url(#glow)">SATHYAN</text>
+
+  <!-- Subtitle / Role -->
+  <text x="425" y="150" text-anchor="middle" class="role-text">Cloud Learner // AWS &amp; Cloud Infrastructure</text>
+</svg>
