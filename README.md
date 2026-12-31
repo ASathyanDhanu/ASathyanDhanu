@@ -158,7 +158,7 @@ Learning Linux through daily practical exercises.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ASathyanDhanu&theme=algolia&no-frame=true&no-bg=true&margin-w=5" width="100%" />
+<img src="https://gh-trophy.cdnsoft.net/?username=ASathyanDhanu&theme=algolia&no-frame=true&no-bg=true&margin-w=5" width="100%" />
 
 </div>
 
