@@ -7,7 +7,7 @@
 </a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ASathyanDhanu-181717?style=for-the-badge&logo=github)](https://github.com/ASathyanDhanu)
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://www.linkedin.com/in/sathyan-a-032487193/))](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
 </div>
 
