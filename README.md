@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ASathyanDhanu-181717?style=for-the-badge&logo=github)](https://github.com/ASathyanDhanu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sathyan-a-032487193)
+![Location](https://img.shields.io/badge/LOCATION-COIMBATORE%2C%20TAMIL%20NADU-004d00?style=for-the-badge&logo=googlemaps&logoColor=00e600&labelColor=0d1117)
 
 </div>
 
