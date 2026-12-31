@@ -35,6 +35,7 @@ Hello! I'm **Sathyan**, an AWS Cloud Computing learner passionate about cloud in
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![Auto Scaling](https://img.shields.io/badge/Auto_Scaling-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![ECS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white)
 
 ### Storage
 
@@ -98,6 +99,7 @@ Hello! I'm **Sathyan**, an AWS Cloud Computing learner passionate about cloud in
 | 06 | AWS Lambda Deployment | Lambda, Node.js, S3, CloudWatch |
 | 07 | Network Load Balancer | NLB, Launch Templates, ASG |
 | 08 | EC2 Termination Alerts | EC2, EventBridge, SNS |
+| 09 | Amazon ECS Container Deployment | ECS, Docker, ECR, AWS |
 
 <div align="center">
 
